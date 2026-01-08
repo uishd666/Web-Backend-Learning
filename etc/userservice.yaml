@@ -1,3 +1,6 @@
 Name: UserService
 Host: 0.0.0.0
 Port: 8888
+Auth:
+  AccessSecret: "uKq94s!d#s8@_random_secret_string"  # JWT 加密密钥，可以是任意字符串
+  AccessExpire: 86400                                # Token 过期时间，单位：秒 (这里是24小时)
