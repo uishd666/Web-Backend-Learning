@@ -1,0 +1,12 @@
+syntax = "v1"
+
+// 引入刚刚写的 user.api
+import "user.api"
+
+info (
+	title:   "用户中心服务"
+	desc:    "包含用户登录、信息查询、登出"
+	author:  "开发者"
+	version: "v1"
+)
+
